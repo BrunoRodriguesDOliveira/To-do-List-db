@@ -4,20 +4,27 @@ body{
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #f0f0f0;
+    background-color: transparent;
+    background-image: url("https://images8.alphacoders.com/135/1354199.jpeg");
+    background-position: center;
+    background-size: cover; 
+    background-repeat: no-repeat; 
     margin: 0;
+
 }
 
 .container{
-    background-color: rgb(168, 19, 19);
+    background-color: transparent;
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 10px rgba(124, 119, 119, 0.1);
     width: 300px;
 }
 
 h1{
     text-align: center;
+    
+
 }
 
 .input-container{
@@ -28,7 +35,7 @@ h1{
 input{
     flex: 1;
     padding: 10px;
-    border: 1px solid #ccc; 
+    border: 1px solid transparent; 
     border-radius: 4px; 
 }
 
@@ -56,23 +63,23 @@ li{
     justify-content: space-between;
     align-items: center;
     padding: 10px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #f7f4f4;
 }
 
 li.completed{
     text-decoration: line-through;
-    color: #777;
+    color: #ebdfdf;
 }
 
 .remove-btn{
-    background: #dc3545;
+    background: #494848;
     border: none;
     padding: 5px 10px;
-    color: white;
+    color: rgb(92, 4, 4);
     cursor: pointer;
     border-radius: 4px;
 }
 
 .remove-btn:hover{
-    background: #941c28;
+    background: #105e5e;
 }

@@ -44,7 +44,7 @@ app.post('/tasks', async(req, res) => {
     res.status(201).json({message: 'Task Added'});
 });
 
-app.delete('/task/:id', async(req, res) => {
+app.delete('/tasks/:id', async(req, res) => {
     const { id } = req.params;
     await db.run(`DELETE FROM tasks WHERE id = ?`, id);
     res.status(204).send();
